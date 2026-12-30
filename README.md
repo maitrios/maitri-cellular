@@ -18,6 +18,19 @@ widget goes to relctx and its contributors.
 <sub>The panel: active card, connection stats, signal history, data meter, radio mode.</sub>
 </p>
 
+## 2.0.2 changes
+
+### Features
+
+- **The version is visible.** It sits at the bottom of the settings box, and
+  `maitri-cellular version` prints it in the terminal.
+
+### Fixes
+
+- **Theme colors work with Qt 6.12.** Qt 6.12, shipped with maitri.5 and later,
+  adds its own `Color` type, which can shadow the theme's. The panel now names the
+  maitri one explicitly for its accent and popup background colors.
+
 ## 2.0.1 changes
 
 ### Features
@@ -268,6 +281,7 @@ maitri-cellular apply               re-read cellular.conf and reconnect
 maitri-cellular config              edit ~/.config/maitri/cellular.conf
 maitri-cellular log
 maitri-cellular doctor              check the setup
+maitri-cellular version             show the plugin version
 ```
 
 
